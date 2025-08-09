@@ -1,0 +1,76 @@
+/* Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #f1f2f6, #dfe4ea);
+  color: #2f3542;
+  min-height: 100vh;
+}
+
+/* Navbar styling */
+.navbar {
+  background-color: #2f3542;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.navbar a {
+  color: #f1f2f6;
+  text-decoration: none;
+  margin: 0 1rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #70a1ff;
+}
+
+/* Card styling */
+.card {
+  background-color: #ffffff;
+  max-width: 420px;
+  margin: 5rem auto;
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h1 {
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+  font-weight: 600;
+  color: #2f3542;
+}
+
+/* Button styling */
+.card button {
+  padding: 0.75rem 1.75rem;
+  font-size: 1rem;
+  background-color: #3742fa;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.card button:hover {
+  background-color: #2f35e0;
+  transform: translateY(-2px);
+}
